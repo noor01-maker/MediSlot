@@ -1,0 +1,6 @@
+1001|1001|doc123|Rahman Hossain|Cardiology|1000.0|09:00 AM,10:00 AM,11:00 AM,02:00 PM
+1002|1002|doc123|Farhana Akter|Neurology|900.0|09:00 AM,10:00 AM,11:00 AM
+1003|1003|doc123|Sabbir Ahmed|Dermatology|700.0|09:00 AM,10:00 AM,11:00 AM
+1004|1004|doc123|Nusrat Jahan|Medicine|700.0|09:00 AM,10:00 AM,11:00 AM
+1005|1005|doc123|Kamal Uddin|Orthopedics|800.0|09:00 AM,10:00 AM,11:00 AM
+1006|1006|doc123|Tasnim Karim|Cardiology|900.0|09:00 AM,10:00 AM,11:00 AM
